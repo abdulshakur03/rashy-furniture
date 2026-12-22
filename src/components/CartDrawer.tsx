@@ -49,7 +49,7 @@ export function CartDrawer() {
           <div className="flex items-center gap-2.5">
             <Truck className="w-5 h-5 text-primary" />
             <h2 className="font-serif text-xl font-semibold text-primary">
-              Your Order Bag
+              Your Order Truck
             </h2>
             <span className="text-sm text-on-surface-variant tabular-nums">
               ({totalItems})
@@ -73,7 +73,7 @@ export function CartDrawer() {
                 <Truck className="w-6 h-6" strokeWidth={1.6} />
               </div>
               <h3 className="font-serif text-xl font-semibold text-primary">
-                Your order bag is empty
+                Your order truck is empty
               </h3>
               <p className="text-sm text-on-surface-variant mt-2 max-w-xs">
                 Explore our handcrafted furniture collection and add pieces to send a single formatted order via WhatsApp.

@@ -44,9 +44,9 @@ export function Header() {
           >
             <span className="relative block h-[60px] w-[90px] sm:h-[72px] sm:w-[108px] overflow-hidden shrink-0">
               <img
-                src="/assets/aistudio/Rashylogo_bd5c671e.png"
+                src="/assets/aistudio/Rashylogo_bd5c671e.svg"
                 alt="Rashy Furnitures and Interior"
-                className="w-[120%] max-w-none h-auto absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-[57%] mix-blend-multiply select-none"
+                className="w-[100%] max-w-none h-auto absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-[57%] mix-blend-multiply select-none"
               />
             </span>
           </Link>
