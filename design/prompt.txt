@@ -1,0 +1,54 @@
+Build a complete, production-ready, fully responsive website for "Rashy Furnitures and Interior" (handle: rashyfurnitureinteriordeco), a Nigerian furniture-making and interior decoration business. Tagline: "Inspired by you, designed by Rashy."
+
+I have attached my desktop designs (screenshots and/or exported HTML/CSS from Google Stitch). Match them faithfully: layout, colors, typography, spacing, imagery style and component styling. Do not redesign them. Where the designs don't cover something (mobile views, extra pages), extend the same design language.
+
+TECH STACK
+- React (functional components + hooks) with Vite
+- React Router for page navigation
+- Tailwind CSS for styling, with the brand colors defined as theme tokens: charcoal-green #1F2D2A, bright green #3DDC57, warm off-white #F7F5F0
+- No backend. Store data in local JSON/JS files and keep cart state in React Context (persisted to localStorage)
+- Clean folder structure: /components, /pages, /data, /context, /utils
+
+PAGES / ROUTES
+1. Home: hero, services, featured collections, how it works, recent projects, why choose us, testimonials, CTA banner, footer (as in my design)
+2. Furniture / Shop: product grid with category filter tabs (Living Room, Bedroom, Dining, Office, Kitchen and Wardrobes), search, and sort
+3. Product Details: image gallery, name, description, price in Naira (₦), materials, dimensions, quantity selector, "Order on WhatsApp" and "Add to Cart" buttons, related products
+4. Interior Design (services): the services offered, with a "Book a Consultation" button
+5. Portfolio: filterable gallery with a lightbox viewer
+6. About: story, mission, team/workshop section
+7. Contact: quote-request form, business details, map placeholder, social links
+8. Cart (drawer or page): list items, change quantities, remove items, total in ₦, "Order via WhatsApp" button
+9. 404 page
+
+Use realistic placeholder content and royalty-free placeholder images (Unsplash URLs are fine). Put all products, services and projects in /data files so I can edit them easily.
+
+RESPONSIVENESS (very important)
+- Mobile-first, and it must look polished at 360px, 768px, 1024px and 1440px+
+- Mobile: hamburger menu with a slide-in drawer, stacked sections, touch-friendly buttons (min 44px height), a sticky bottom action bar on product pages
+- Tablet and desktop: adapt grids (1 → 2 → 3 → 4 columns) and keep my desktop design intact
+- No horizontal scrolling at any width
+
+WHATSAPP INTEGRATION (core requirement)
+Business WhatsApp number: 08100723652. Use it in international format: 2348100723652.
+Create one reusable helper in /utils/whatsapp.js that opens:
+https://wa.me/2348100723652?text=<URL-encoded message>
+in a new tab (target="_blank", rel="noopener noreferrer").
+
+Use it everywhere, each with a pre-filled message:
+- Floating WhatsApp button (bottom right on every page): "Hello Rashy Furnitures, I'd like to make an enquiry."
+- "Order on WhatsApp" on a product: "Hello Rashy Furnitures, I'd like to order: [Product name] x [Qty] — ₦[Price]. Link: [page URL]"
+- Cart "Order via WhatsApp": a formatted list of every item with quantity and price, the total, then "Please confirm availability and delivery."
+- Any "Get a Free Quote", "Book a Consultation" or "Order Now" button: a relevant pre-filled message
+- Contact/quote form: on submit, validate the fields, then open WhatsApp with all the form details (name, phone, project type, budget, message) in the message
+- Footer and Contact page: the phone number as a clickable tel: link and a WhatsApp link
+
+INTERACTIVITY & POLISH
+- Smooth hover states, subtle scroll-reveal animations, image lazy loading
+- Form validation with clear error messages
+- Loading skeletons for image grids, toast notifications ("Added to cart")
+- Active nav link highlighting; scroll to top on route change
+- Accessibility: semantic HTML, alt text, focus states, aria-labels on icon buttons
+- SEO: page titles and meta descriptions per route, favicon from the logo
+
+DELIVERABLE
+A working app I can run locally with `npm install && npm run dev` and deploy to Vercel or Netlify, plus a short README explaining how to edit products, change the WhatsApp number (one constant in one file) and add images. You can hotlink images from the html

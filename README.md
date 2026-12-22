@@ -1,11 +1,25 @@
-<div align="center">
+# Rashy Furnitures & Interior
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Inspired by you, designed by Rashy.
 
-  <h1>Built with AI Studio</h2>
+## Customizing Content
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Change the WhatsApp number**: Edit `WHATSAPP_NUMBER`, `DISPLAY_PHONE`, and `DISPLAY_PHONE_INTL` in `src/utils/whatsapp.ts` (one place updates every button, footer link, and form across the site).
+- **Edit furniture products**: Update the `PRODUCTS` array in `src/data/products.ts`.
+- **Edit portfolio projects & case study**: Update `FEATURED_CASE_STUDY` and `PROJECTS` in `src/data/projects.ts`.
+- **Edit services, process steps & trust pillars**: Update `src/data/services.ts`.
+- **Edit showrooms, testimonials & material swatches**: Update `src/data/siteConfig.ts`.
+- **Add images**: Place image files in `src/assets/images/` and reference them as `/src/assets/images/<filename>.jpg`. Vite copies `src/assets/` into `dist/src/assets/` on production builds.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Local Development
 
-</div>
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```

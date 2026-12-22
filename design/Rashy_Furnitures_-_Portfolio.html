@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio | Rashy Furnitures &amp; Interior</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed-variant": "#005316",
+            "error-container": "#ffdad6",
+            "secondary-container": "#63fd73",
+            "surface-bright": "#fbf9f4",
+            "tertiary-fixed": "#ffddba",
+            "on-primary-container": "#859591",
+            "inverse-surface": "#30312e",
+            "on-secondary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "outline-variant": "#c2c8c5",
+            "tertiary": "#231200",
+            "primary-fixed": "#d6e6e1",
+            "on-background": "#1b1c19",
+            "surface-container-highest": "#e4e2dd",
+            "surface-variant": "#e4e2dd",
+            "outline": "#737876",
+            "secondary-fixed": "#6fff7a",
+            "error": "#ba1a1a",
+            "tertiary-fixed-dim": "#ecbe8e",
+            "secondary-fixed-dim": "#45e25c",
+            "on-tertiary-container": "#b28a5d",
+            "on-primary-fixed": "#101e1b",
+            "primary": "#0a1816",
+            "surface-dim": "#dbdad5",
+            "secondary": "#006e20",
+            "tertiary-container": "#3f2402",
+            "surface": "#fbf9f4",
+            "on-secondary-container": "#007321",
+            "inverse-primary": "#bacac5",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f0eee9",
+            "on-tertiary-fixed-variant": "#5f401a",
+            "background": "#fbf9f4",
+            "on-surface-variant": "#424846",
+            "on-error-container": "#93000a",
+            "on-secondary-fixed": "#002205",
+            "surface-container-high": "#eae8e3",
+            "inverse-on-surface": "#f2f1ec",
+            "primary-container": "#1f2d2a",
+            "surface-tint": "#53615e",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "surface-container-low": "#f5f3ee",
+            "on-surface": "#1b1c19",
+            "on-primary-fixed-variant": "#3b4a46",
+            "primary-fixed-dim": "#bacac5",
+            "on-tertiary-fixed": "#2b1700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.375rem",
+            "margin-mobile": "1.25rem",
+            "space-lg": "2rem",
+            "gutter-mobile": "1rem",
+            "space-md": "1.25rem",
+            "margin": "3rem",
+            "space-sm": "0.75rem",
+            "space-xl": "3.5rem",
+            "gutter": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Playfair Display"
+            ],
+            "body-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "label-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "body-md": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "title-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ],
+            "title-md": [
+              "Plus Jakarta Sans"
+            ],
+            "label-md": [
+              "Plus Jakarta Sans"
+            ],
+            "label-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg-mobile": [
+              "Playfair Display"
+            ],
+            "display-lg-mobile": [
+              "Playfair Display"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "18px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.08em",
+                "fontWeight": "500"
+              }
+            ],
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-md": [
+              "15px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-sm": [
+              "13px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "title-lg": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-sm": [
+              "22px",
+              {
+                "lineHeight": "30px",
+                "fontWeight": "600"
+              }
+            ],
+            "title-md": [
+              "17px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "600"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.06em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "letterSpacing": "0.04em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "36px",
+                "letterSpacing": "0em",
+                "fontWeight": "600"
+              }
+            ],
+            "display-lg-mobile": [
+              "38px",
+              {
+                "lineHeight": "46px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "700"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .ambient-card {
+      box-shadow: 0 4px 20px -2px rgba(31, 45, 42, 0.05), 0 2px 6px -1px rgba(31, 45, 42, 0.03);
+    }
+    .ambient-card:hover {
+      box-shadow: 0 12px 32px -4px rgba(31, 45, 42, 0.09), 0 4px 12px -2px rgba(31, 45, 42, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-surface/95 dark:bg-inverse-surface/95 backdrop-blur-md shadow-sm">
+<div class="max-w-7xl mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
+<!-- Brand Identity -->
+<a class="flex items-center gap-3 group" href="#">
+<div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-secondary-fixed">
+<span class="material-symbols-outlined text-title-lg" data-icon="chair">chair</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary dark:text-inverse-primary tracking-tight font-bold">Rashy Furnitures &amp; Interior</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">Inspired by you, designed by Rashy</span>
+</div>
+</a>
+<!-- Navigation Links (Desktop) -->
+<nav aria-label="Main Navigation" class="hidden lg:flex items-center gap-7">
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Furniture</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Interior Design</a>
+<a aria-current="page" class="font-label-md text-label-md text-primary dark:text-inverse-primary font-semibold border-b-2 border-secondary dark:border-secondary-fixed pb-1 hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Portfolio</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Contact</a>
+</nav>
+<!-- Trailing Actions -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-on-tertiary-container/40 text-primary font-label-md text-label-md hover:bg-tertiary-fixed/20 transition-all duration-200 active:scale-95" href="#whatsapp">
+<span class="material-symbols-outlined text-title-md text-secondary" data-icon="chat">chat</span>
+<span>WhatsApp Direct</span>
+</a>
+<a class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-primary-container text-surface font-label-md text-label-md border border-on-tertiary-container/30 hover:bg-primary hover:border-secondary-fixed transition-all duration-200 active:scale-95" href="#quote">
+<span>Get a Free Quote</span>
+<span class="material-symbols-outlined text-title-md" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</header>
+<main class="max-w-[1360px] mx-auto px-4 md:px-12 py-12 md:py-16 space-y-16">
+<!-- 1) Editorial Header & Location Filter Pills -->
+<section class="space-y-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+<div class="lg:col-span-8 space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant/50">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">BESPOKE NIGERIAN CRAFTSMANSHIP</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-primary">
+            Curated Portfolio &amp; Real-Life Transformations
+          </h1>
+</div>
+<div class="lg:col-span-4 lg:pb-2">
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Generational woodwork, tailored joinery, and architectural interior curation across Lagos, Abuja, and Ilorin.
+          </p>
+</div>
+</div>
+<!-- Location Filter Pills -->
+<div aria-label="Filter portfolio by location" class="flex flex-wrap items-center gap-3 pt-2" role="group">
+<button class="filter-pill active-pill inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-container text-surface font-label-md text-label-md transition-all duration-200" data-filter="All" type="button">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span>All</span>
+</button>
+<button class="filter-pill inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-all duration-200" data-filter="Banana Island" type="button">
+<span>Banana Island</span>
+</button>
+<button class="filter-pill inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-all duration-200" data-filter="Maitama Abuja" type="button">
+<span>Maitama Abuja</span>
+</button>
+<button class="filter-pill inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-all duration-200" data-filter="Ilorin (GRA)" type="button">
+<span>Ilorin (GRA)</span>
+</button>
+<button class="filter-pill inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-low border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md text-label-md transition-all duration-200" data-filter="Lekki Phase 1" type="button">
+<span>Lekki Phase 1</span>
+</button>
+</div>
+</section>
+<!-- 2) Featured Before & After Case Study Card -->
+<section aria-labelledby="featured-case-study">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 ambient-card overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12">
+<!-- Side-by-Side Before/After Photos -->
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-1 bg-surface-container-high p-1">
+<!-- Before Photo -->
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="An unfinished luxury penthouse living room bare concrete shell in Banana Island Lagos, showing raw plastered walls, exposed floor screed, and large floor-to-ceiling windows overlooking the lagoon in soft natural daylight. Modern architectural photography with warm neutral tones and crisp structural lines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClGI_GS4e7rkWVCQ8AwdDAVhqgU9sRsB7rdp_0Gxh1qwgrdfpW0FfCHk79BddHpk2uFugDvwZc1EyVW7H1a0m_808CqnBvc3PTxqdi2ek3JLQwT-WBW_meR4wqJYWhpTHEwA4l-4_5I2a9dUMEWXcTA0w-GWgR6wey1yYdtqJjxaQwYNqJSzzFXGgjRucCqFE20tOAyFUsu-T2JvKJnvkUk367Zq4fhmfaIoPasRE"/>
+<span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-primary/90 text-surface font-label-sm text-label-sm backdrop-blur-sm">BEFORE · BARE SHELL</span>
+</div>
+<!-- After Photo -->
+<div class="relative aspect-[4/5] overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover" data-alt="A completed luxury penthouse living and dining room in Banana Island Lagos featuring bespoke Nigerian Iroko wood wall paneling, custom linen sectional sofa, sculptural teak dining table, and warm brass pendant lighting. Modern organic luxury editorial interior photography with warm cream and deep charcoal tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhInIpZZUP-wJDt5hW-7YqFk9v1rMRisEL2i6zEh1576sx-aj3sEJf0bRdiQbbNxpqdA0yjfHp8f1Oox3uBizh6QoRJwd4q0SDtzxVX0YyKmrCa5iaN_zA-jRC7FaKT40EmKCznjU8w7GCK8_SDGaq6P0kRdFOH-pF-R3iFk2E1U5NpBjyiaclo4oVzLhrnhvmE-IHlFsJ5ZUQxHqsW1aELQNnkEYXR1iMt4dmpJg"/>
+<span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm shadow-sm">AFTER · BESPOKE SERENITY</span>
+</div>
+</div>
+<!-- Case Study Details -->
+<div class="lg:col-span-5 p-8 md:p-10 flex flex-col justify-between space-y-8">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-tertiary-container tracking-widest">FEATURED CASE STUDY</span>
+<span class="inline-flex items-center gap-1.5 text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-title-md" data-icon="verified">verified</span>
+<span>COMPLETED</span>
+</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary" id="featured-case-study">
+                Banana Island Penthouse: From Bare Shell to Bespoke Serenity
+              </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Transforming a raw 420sqm waterfront concrete shell into a warm, acoustically balanced sanctuary. Every fluted Iroko wall panel, recessed brass inlay, and custom-upholstered lounge piece was fabricated in our Ilorin &amp; Lagos workshops.
+              </p>
+</div>
+<!-- Metadata Ledger -->
+<div class="grid grid-cols-2 gap-6 py-6 border-y border-outline-variant/40">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">SCOPE</span>
+<span class="mt-1 block font-title-md text-title-md text-primary">Full Living &amp; Dining</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">TIMELINE</span>
+<span class="mt-1 block font-title-md text-title-md text-primary">28 Business Days</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">TIMBER SPECIES</span>
+<span class="mt-1 block font-body-md text-body-md text-on-surface">Kiln-Dried Iroko &amp; Teak</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">FINISHES</span>
+<span class="mt-1 block font-body-md text-body-md text-on-surface">Matte Oil &amp; Brushed Brass</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary-container text-surface font-label-md text-label-md hover:bg-primary transition-all duration-200 active:scale-95" href="#quote">
+<span>Request Similar Scope</span>
+<span class="material-symbols-outlined text-title-md" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Includes 3D Architectural Walkthrough</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3) Masonry-Style Project Gallery Grid -->
+<section aria-labelledby="gallery-heading" class="space-y-8">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">SELECTED WORKS</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-1" id="gallery-heading">
+            Signature Spaces &amp; Custom Joinery
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="project-count">
+          Showing 5 curated projects
+        </p>
+</div>
+<!-- Masonry Grid -->
+<div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6" id="portfolio-grid">
+<!-- Card 1: Diplomatic Residence Lounge (Maitama, Abuja) -->
+<article class="portfolio-card break-inside-avoid bg-surface-container-lowest rounded-xl border border-outline-variant/40 ambient-card overflow-hidden transition-all duration-300" data-location="Maitama Abuja">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A grand diplomatic residence lounge in Maitama Abuja featuring custom Nigerian walnut wall paneling, plush cream bouclé armchairs, a sculpted travertine coffee table, and warm indirect cove lighting. High-end editorial interior photography in warm neutral tones and deep forest charcoal accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArcRnxEvapICYlU95XnivqOcdx5wt1yvpOa5-R34g_VweZi4vBvG4vrHAJmlGD5eyyxwLBtOX2nBHIRy91oI0cQfrU5vNQISIfGMd04AavrUaauXqzThvATF78hBGsk-Uuc585enk9lCtI5ECotlXNwrl-XTuIACR0oEtQdqMZC0xpSi62DamnCfPBq0CCGd2GwTQRKCkQ_2EHlsOhqby_2ar_Ym3Ve8_HR-XYSNc"/>
+<span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 text-primary font-label-sm text-label-sm backdrop-blur-sm">Maitama, Abuja</span>
+</div>
+<div class="p-6 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Diplomatic Residence Lounge (Maitama, Abuja)
+            </h3>
+<div class="grid grid-cols-2 gap-4 pt-3 border-t border-outline-variant/30">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">WOOD &amp; FABRIC</span>
+<span class="font-body-sm text-body-sm text-on-surface">African Walnut · Bouclé</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">TURNAROUND</span>
+<span class="font-body-sm text-body-sm text-on-surface">21 Business Days</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 2: Fintech Headquarters Boardroom (Victoria Island, Lagos) -->
+<article class="portfolio-card break-inside-avoid bg-surface-container-lowest rounded-xl border border-outline-variant/40 ambient-card overflow-hidden transition-all duration-300" data-location="All">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A sleek executive fintech headquarters boardroom in Victoria Island Lagos with a 14-seater bespoke smoked oak conference table, fluted acoustic timber walls, leather ergonomic seating, and brass linear pendant lighting. Modern organic luxury corporate interior photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtZNuCdm8EAIbMxImTIWlLeaHA0_9yEapSYzj_axkkJpjIfG0O6Q0B2qlvmWeh7LMJ049Ccn8SmhgP4TW6CMwnHziKP82SdJJIa-XqOOmY2UCnBw1sh_uLcXbdB4hVxQzjqkCgYj4KOkV430hZYzlk93YFonk6UtV1h7FIFXq4yit0s3LulDk4pCZCs9ta5DH28nzzvRfceqMTgnxcvqZqeeWT9rNRSHHXDaKiQbY"/>
+<span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 text-primary font-label-sm text-label-sm backdrop-blur-sm">Victoria Island, Lagos</span>
+</div>
+<div class="p-6 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Fintech Headquarters Boardroom (Victoria Island, Lagos)
+            </h3>
+<div class="grid grid-cols-2 gap-4 pt-3 border-t border-outline-variant/30">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">WOOD &amp; FINISH</span>
+<span class="font-body-sm text-body-sm text-on-surface">Smoked Oak · Anodized Brass</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">CAPACITY</span>
+<span class="font-body-sm text-body-sm text-on-surface">14-Seater Custom Table</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 3: The Palm Haven Master Suite (Lekki Phase 1, Lagos) -->
+<article class="portfolio-card break-inside-avoid bg-surface-container-lowest rounded-xl border border-outline-variant/40 ambient-card overflow-hidden transition-all duration-300" data-location="Lekki Phase 1">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A serene master bedroom suite in Lekki Phase 1 Lagos featuring a custom king-sized upholstered linen bed frame, honey cedar floating nightstands, woven cane wardrobe doors, and soft morning sunlight filtering through sheer curtains. Warm organic luxury residential interior photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKfEH5UAQBiVk2fTXp4prGniERZlKR88Kxg2Y1x_Erl9XIgHcFNcEeCvjflD2kEkfRRi7B1S9X_7uX4yAQTstkojK8ZwMi06Yjqs9u8HIXf6pZsk2yzA8MYYkfwG7JdZcbysaiMzg7QRv9jFJMTtjk7XDTaVT3sM-rO9X-SF3CcRxFrpigezbIbEt1A4ypxjIf0voivv15O7xDL6kUuaKCV2YokIWJSB1BC1EsUBc"/>
+<span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 text-primary font-label-sm text-label-sm backdrop-blur-sm">Lekki Phase 1, Lagos</span>
+</div>
+<div class="p-6 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              The Palm Haven Master Suite (Lekki Phase 1, Lagos)
+            </h3>
+<div class="grid grid-cols-2 gap-4 pt-3 border-t border-outline-variant/30">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">WOOD &amp; FABRIC</span>
+<span class="font-body-sm text-body-sm text-on-surface">Honey Cedar · Belgian Linen</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">SCOPE</span>
+<span class="font-body-sm text-body-sm text-on-surface">Suite &amp; Walk-in Closet</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 4: GRA Heritage Villa Dining (Ilorin, Kwara) -->
+<article class="portfolio-card break-inside-avoid bg-surface-container-lowest rounded-xl border border-outline-variant/40 ambient-card overflow-hidden transition-all duration-300" data-location="Ilorin (GRA)">
+<div class="relative aspect-[16/10] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A refined heritage villa dining room in Ilorin GRA Kwara featuring a handcrafted solid Teak 10-seater dining table, upholstered olive-toned dining chairs, a bespoke glass-front crockery cabinet, and warm ambient chandelier lighting. Editorial craftsmanship interior photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRRqj6J5sIYY0nGD3FQmnVs_yvMl7dLoUXFeRP9JFBRjWWws5hy5LMDclOVRPv0WS_9LX8dCYztAtvQWNy9jnOK8_kHiVsqqouDRSj_K_MwB_NCQJUU24T65Ek85vWj5SKTvr3KsmxGePCdDxheMqLxyX9LHf5lSdq2vjE89NafhbgIRdNXW8-gKM8p6XXBUFuqdYF-k9HrmEnly3nNM5h2YNWY_tnWHWw7h2o5hw"/>
+<span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 text-primary font-label-sm text-label-sm backdrop-blur-sm">Ilorin, Kwara</span>
+</div>
+<div class="p-6 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              GRA Heritage Villa Dining (Ilorin, Kwara)
+            </h3>
+<div class="grid grid-cols-2 gap-4 pt-3 border-t border-outline-variant/30">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">WOOD &amp; FABRIC</span>
+<span class="font-body-sm text-body-sm text-on-surface">Solid Teak · Velvet</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">TURNAROUND</span>
+<span class="font-body-sm text-body-sm text-on-surface">18 Business Days</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Card 5: Ikoyi Waterfront Duplex -->
+<article class="portfolio-card break-inside-avoid bg-surface-container-lowest rounded-xl border border-outline-variant/40 ambient-card overflow-hidden transition-all duration-300" data-location="Banana Island">
+<div class="relative aspect-[4/5] overflow-hidden">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="A double-height waterfront duplex living room in Ikoyi Lagos with bespoke floor-to-ceiling Iroko wood bookshelves, a curved modular cream sofa, brass architectural staircase accents, and panoramic water views. Modern organic luxury interior photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASSkl4pnXHOriYEA9XbjzzAAFAROIAaAZuTXZ800Smh34UraAtzSBdvhT6o2iAYtacbgxxVycmDHLIWEsp_KyPalxJnNJBXdagOKlbdQsgHhWs1-oUcIBfX2Qat0Om04bzMye7b5ULSQH_Ea7qAK2-vYKWqOhuxo9K4L7bYjqIO3QcZniANX2k6jaloLR7ReE3_oUr_KhQ22_5iQk5ChqKdONcntXBOkllU8QDZpg"/>
+<span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-surface/90 text-primary font-label-sm text-label-sm backdrop-blur-sm">Ikoyi, Lagos</span>
+</div>
+<div class="p-6 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Ikoyi Waterfront Duplex
+            </h3>
+<div class="grid grid-cols-2 gap-4 pt-3 border-t border-outline-variant/30">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">WOOD &amp; FINISH</span>
+<span class="font-body-sm text-body-sm text-on-surface">Iroko · Brushed Brass</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">TURNAROUND</span>
+<span class="font-body-sm text-body-sm text-on-surface">32 Business Days</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 4) Client Testimonial Strip & 'Start Your Transformation' CTA -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Testimonial Strip -->
+<div class="lg:col-span-7 bg-surface-container-low rounded-xl p-8 md:p-10 border border-outline-variant/40 flex flex-col justify-between space-y-6">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-title-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-title-md" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<blockquote class="font-headline-sm text-headline-sm text-primary italic">
+          "Rashy Furnitures delivered our Banana Island penthouse ahead of schedule. The precision of the Iroko joinery and the warmth of the living space exceeded every expectation."
+        </blockquote>
+<div class="flex items-center justify-between pt-4 border-t border-outline-variant/40">
+<div>
+<p class="font-title-md text-title-md text-primary">Engr. Babatunde Adebayo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Penthouse Owner · Banana Island, Lagos</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-tertiary-container">VERIFIED CLIENT</span>
+</div>
+</div>
+<!-- Start Your Transformation CTA -->
+<div class="lg:col-span-5 bg-primary-container text-surface rounded-xl p-8 md:p-10 flex flex-col justify-between space-y-6" id="quote">
+<div class="space-y-3">
+<span class="font-label-sm text-label-sm text-secondary-fixed">BESPOKE CONSULTATION</span>
+<h2 class="font-headline-md text-headline-md text-surface">
+            Start Your Transformation
+          </h2>
+<p class="font-body-md text-body-md text-primary-fixed-dim">
+            Book a private site measurement or showroom visit in Lagos, Abuja, or Ilorin. Receive a tailored 3D concept and material board.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-3 pt-2">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md hover:bg-secondary-fixed-dim transition-all duration-200 active:scale-95" href="#">
+<span>Book Free Consultation</span>
+<span class="material-symbols-outlined text-title-md" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Shared Footer -->
+<footer class="w-full bg-primary-container dark:bg-primary text-on-primary dark:text-inverse-on-surface border-t border-outline-variant dark:border-outline mt-16">
+<div class="max-w-7xl mx-auto px-4 md:px-8 py-12 space-y-10">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-5 space-y-3">
+<span class="font-headline-sm text-headline-sm text-on-primary dark:text-inverse-on-surface tracking-tight block">
+            Rashy Furnitures &amp; Interior
+          </span>
+<p class="font-body-sm text-body-sm text-on-primary-container max-w-sm">
+            Modern Nigerian bespoke craftsmanship, architectural joinery, and luxury interior curation.
+          </p>
+</div>
+<div class="md:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-6">
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-secondary-fixed block">NAVIGATION</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Home</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Furniture</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Interior Design</a></li>
+<li><a class="text-secondary-fixed dark:text-secondary-fixed-dim font-semibold hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Portfolio</a></li>
+</ul>
+</div>
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-secondary-fixed block">COMPANY</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">About</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Contact</a></li>
+</ul>
+</div>
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-secondary-fixed block">SHOWROOMS</span>
+<ul class="space-y-2 font-body-sm text-body-sm">
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Lagos Showroom</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Abuja Showroom</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Ilorin Workshop</a></li>
+<li><a class="text-on-primary-container dark:text-inverse-on-surface hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Port Harcourt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          © 2025 Rashy Furnitures and Interior. Inspired by you, designed by Rashy.
+        </p>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp Chat Widget -->
+<a aria-label="Chat with Rashy Furnitures on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-3 px-5 py-3.5 rounded-full bg-secondary text-on-secondary shadow-lg hover:bg-on-secondary-container transition-all duration-200 active:scale-95" href="https://wa.me/2348000000000" id="whatsapp" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-title-lg" data-icon="chat">chat</span>
+<span class="font-label-md text-label-md">WhatsApp Us</span>
+</a>
+<!-- Interactive Location Filter Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const pills = document.querySelectorAll('.filter-pill');
+      const cards = document.querySelectorAll('.portfolio-card');
+      const countEl = document.getElementById('project-count');
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          const filter = pill.getAttribute('data-filter');
+
+          // Reset all pills
+          pills.forEach(p => {
+            p.classList.remove('bg-primary-container', 'text-surface');
+            p.classList.add('bg-surface-container-low', 'border', 'border-outline-variant', 'text-on-surface-variant');
+            const dot = p.querySelector('.bg-secondary-fixed');
+            if (dot) dot.remove();
+          });
+
+          // Activate clicked pill
+          pill.classList.remove('bg-surface-container-low', 'border', 'border-outline-variant', 'text-on-surface-variant');
+          pill.classList.add('bg-primary-container', 'text-surface');
+          const dot = document.createElement('span');
+          dot.className = 'w-2 h-2 rounded-full bg-secondary-fixed';
+          pill.prepend(dot);
+
+          // Filter cards
+          let visibleCount = 0;
+          cards.forEach(card => {
+            const loc = card.getAttribute('data-location');
+            if (filter === 'All' || loc === filter) {
+              card.style.display = 'block';
+              visibleCount++;
+            } else {
+              card.style.display = 'none';
+            }
+          });
+
+          countEl.textContent = `Showing ${visibleCount} curated project${visibleCount === 1 ? '' : 's'}`;
+        });
+      });
+    });
+  </script>
+</body></html>

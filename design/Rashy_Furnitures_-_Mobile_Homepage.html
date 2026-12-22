@@ -1,0 +1,654 @@
+<!DOCTYPE html><html lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "error": "#ba1a1a", "on-tertiary-fixed-variant": "#5f401a", "inverse-primary": "#bacac5", "on-error-container": "#93000a", "surface-container-low": "#f5f3ee", "secondary-container": "#63fd73", "outline-variant": "#c2c8c5", "tertiary": "#231200", "primary-fixed-dim": "#bacac5", "on-secondary": "#ffffff", "surface-container-highest": "#e4e2dd", "on-error": "#ffffff", "on-tertiary-fixed": "#2b1700", "primary-container": "#1f2d2a", "background": "#fbf9f4", "tertiary-container": "#3f2402", "on-secondary-fixed": "#002205", "surface-container": "#f0eee9", "tertiary-fixed": "#ffddba", "secondary-fixed-dim": "#45e25c", "on-primary-container": "#859591", "primary-fixed": "#d6e6e1", "surface-tint": "#53615e", "on-primary-fixed": "#101e1b", "error-container": "#ffdad6", "on-secondary-container": "#007321", "on-primary": "#ffffff", "on-surface-variant": "#424846", "surface-variant": "#e4e2dd", "surface-bright": "#fbf9f4", "on-tertiary-container": "#b28a5d", "secondary-fixed": "#6fff7a", "inverse-surface": "#30312e", "on-surface": "#1b1c19", "tertiary-fixed-dim": "#ecbe8e", "outline": "#737876", "surface-dim": "#dbdad5", "inverse-on-surface": "#f2f1ec", "on-background": "#1b1c19", "on-tertiary": "#ffffff", "secondary": "#006e20", "on-primary-fixed-variant": "#3b4a46", "primary": "#0a1816", "surface-container-high": "#eae8e3", "surface-container-lowest": "#ffffff", "surface": "#fbf9f4", "on-secondary-fixed-variant": "#005316" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "space-sm": "0.75rem", "margin": "3rem", "space-xs": "0.375rem", "margin-mobile": "1.25rem", "gutter-mobile": "1rem", "space-md": "1.25rem", "gutter": "1.5rem", "space-xl": "3.5rem", "space-lg": "2rem" }, fontFamily: { "title-lg": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-md": ["Playfair Display"], "body-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Playfair Display"], "display-lg-mobile": ["Playfair Display"], "body-lg": ["Plus Jakarta Sans"], "headline-sm": ["Playfair Display"], "headline-lg-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"], "label-md": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "title-lg": ["20px", { lineHeight: "28px", fontWeight: "600" }], "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.08em", fontWeight: "500" }], "headline-md": ["28px", { lineHeight: "36px", fontWeight: "600" }], "body-sm": ["13px", { lineHeight: "20px", fontWeight: "400" }], "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.04em", fontWeight: "600" }], "display-lg": ["56px", { lineHeight: "64px", letterSpacing: "-0.02em", fontWeight: "700" }], "display-lg-mobile": ["38px", { lineHeight: "46px", letterSpacing: "-0.01em", fontWeight: "700" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "headline-sm": ["22px", { lineHeight: "30px", fontWeight: "600" }], "headline-lg-mobile": ["28px", { lineHeight: "36px", letterSpacing: "0em", fontWeight: "600" }], "headline-lg": ["40px", { lineHeight: "48px", letterSpacing: "-0.01em", fontWeight: "600" }], "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.06em", fontWeight: "600" }], "title-md": ["17px", { lineHeight: "24px", fontWeight: "600" }], "body-md": ["15px", { lineHeight: "24px", fontWeight: "400" }] } } } }</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;min-height:100vh;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style></head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-container selection:text-on-secondary-fixed"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)]"><div class="h-16 px-gutter-mobile flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="relative flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WgqFLP4bp_9JJwiuYn-Hl83C8IhginYClPk4K8yG8jQtEiM_PiuVCMyTK-gkq5WHT0tM-wR9X8ACx9mqUM7yBPEmlqfOZjCHDRH8s-XcTz1gZYElYMKCFULjwebjbiTDvpWEjMYlJJo9vOxzO7qZWhh6NonO_dY2JizvEj5GfKjsfp5F1wjeQmyvwxrON3S78g85Pnv1tQg9xHcQtZvpXw0Ot3rbX17kDVUyjCmAZPe8sBPgLEk5jULWc"></div><div class="flex flex-col"><span class="font-headline-sm text-title-md font-bold tracking-tight text-primary leading-none">Rashy</span><span class="font-label-sm uppercase tracking-wider text-primary text-[9px] leading-tight whitespace-nowrap">Inspired by you, designed by Rashy</span></div></div><div class="flex items-center gap-1"><a aria-label="Direct WhatsApp Consultation" class="w-11 h-11 rounded-full flex items-center justify-center bg-secondary-container/20 text-secondary hover:bg-secondary-container transition-colors" href="https://wa.me/" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[20px]">chat</span></a><button aria-label="Menu" class="w-11 h-11 rounded-full flex items-center justify-center text-primary hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">menu</span></button></div></div><div class="px-gutter-mobile pb-space-xs hidden"><span class="font-title-md text-title-md text-primary">Showcase</span></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- 1. HERO SECTION -->
+<section class="relative px-gutter-mobile pt-4 pb-8 overflow-hidden">
+<!-- Ambient subtle glow -->
+<div class="absolute -top-16 -right-16 w-64 h-64 rounded-full bg-secondary-container/15 blur-3xl pointer-events-none"></div>
+<div class="absolute top-48 -left-20 w-52 h-52 rounded-full bg-on-tertiary-container/10 blur-2xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-4">
+<!-- Badge -->
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-container-high w-fit">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Handcrafted in Nigeria • Nationwide Delivery</span>
+</div>
+<!-- Headline -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary tracking-tight font-bold">
+        Furniture &amp; Interiors, <span class="italic font-normal text-on-tertiary-container">Designed Around You.</span>
+</h1>
+<!-- Subheadline -->
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+        Custom-made luxury furniture and turnkey interior decoration across Lagos, Abuja, Ilorin, and beyond.
+      </p>
+<!-- CTA Buttons -->
+<div class="flex flex-col gap-2.5 pt-1">
+<a class="w-full py-3.5 px-6 rounded-full bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-transform" href="#consultation-quote">
+<span class="material-symbols-outlined text-[20px]">architecture</span>
+<span class="">Get a Free Quote</span>
+</a>
+<a class="w-full py-3.5 px-6 rounded-full bg-surface-container text-primary font-label-lg text-label-lg font-semibold flex items-center justify-center gap-2 active:bg-surface-container-high transition-colors" href="#signature-collections">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+<span class="">View Our Work</span>
+</a>
+</div>
+<!-- Editorial Feature Hero Card -->
+<div class="relative mt-3 rounded-xl overflow-hidden shadow-md bg-surface-container-lowest">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="Opulent Nigerian contemporary living room in Lekki with handcrafted emerald velvet curved sofa, fluted seasoned teak credenza, warm architectural cove lighting, and Nigerian bronze decorative accents on marble side tables in warm ambient sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfhFMl8zu2TEbpUl97_59fFKdxMcEmPYsIl79tMQgNVpcUDgh1-0F6cibYZzB9TzfitXg8tivQYcxy9m6xGRiJ-TcvxJPvQDV4vOlW7Js32dv-_La4lGiAQR7bWIKBWX1riMXasgSrCduoJ0e5QWi2OmqBCUXPGXxVopCQWB5dLYPh0MLRzJlhsGOtTHUMM9Z18fu0y-VaiMqms_wqhLEFmomu12TaJEQoPgb3_Bg">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-on-primary">
+<div>
+<p class="font-label-sm text-[10px] uppercase tracking-widest text-secondary-container font-semibold">Flagship Showcase</p>
+<p class="font-headline-sm text-title-md font-bold text-white">The Ikoyi Horizon Penthouse</p>
+</div>
+<span class="px-2.5 py-1 rounded bg-primary-container/80 backdrop-blur-md text-[11px] font-label-sm font-semibold text-primary-fixed">Bespoke Living</span>
+</div>
+</div>
+</div>
+<!-- Trust Metrics Horizontal Strip -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-2 pb-1">
+<div class="flex-shrink-0 flex items-center gap-2 px-3 py-2 rounded-full bg-surface-container text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap">1,200+ Homes Transformed</span>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2 px-3 py-2 rounded-full bg-surface-container text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">park</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap">100% Solid Hardwood</span>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2 px-3 py-2 rounded-full bg-surface-container text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">star</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap">4.9/5 Rating (Lagos, Abuja &amp; Ilorin)</span>
+</div>
+<div class="flex-shrink-0 flex items-center gap-2 px-3 py-2 rounded-full bg-surface-container text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_shipping</span>
+<span class="font-label-sm text-label-sm whitespace-nowrap">Free Nationwide Consultation</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. BESPOKE SERVICES -->
+<section class="px-gutter-mobile py-6 bg-surface-container-low">
+<div class="flex flex-col gap-1 mb-4">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container font-semibold">Artisanal Mastery</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">Our Bespoke Services</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">From raw tropical timbers to gallery-grade living spaces.</p>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Service 1 -->
+<div class="flex flex-col p-3.5 rounded-xl bg-surface-container-lowest shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">chair</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary leading-tight">Custom Furniture</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-1 leading-snug">Sofas, 8-seater dining suites, sculpted accent chairs &amp; daybeds.</p>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="flex flex-col p-3.5 rounded-xl bg-surface-container-lowest shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">design_services</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary leading-tight">Interior Decoration</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-1 leading-snug">Spatial layout, layered illumination, acoustic wall fluting &amp; drapery.</p>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="flex flex-col p-3.5 rounded-xl bg-surface-container-lowest shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">corporate_fare</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary leading-tight">Turnkey Fit-Outs</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-1 leading-snug">Executive suites, boardroom credenzas &amp; luxury clinic lounges.</p>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="flex flex-col p-3.5 rounded-xl bg-surface-container-lowest shadow-sm gap-2">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[22px]">handyman</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary leading-tight">Upholstery Care</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant mt-1 leading-snug">Restoration, imported Turkish velvets &amp; heirloom refinishing.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. FEATURED SIGNATURE COLLECTIONS -->
+<section class="px-gutter-mobile py-6" id="signature-collections">
+<div class="flex flex-col gap-1 mb-3">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container font-semibold">Curated Portfolio</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">Signature Collections</h2>
+</div>
+<span class="font-label-sm text-[11px] px-2 py-1 rounded bg-secondary-container/30 text-on-secondary-container font-bold">₦ Direct Pricing</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Handcrafted in our workshop with solid Nigerian hardwoods.</p>
+</div>
+<!-- Filter Pills (Interactive JS Filterable) -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-3 pt-1" id="collection-filters">
+<button class="filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-primary text-on-primary" data-filter="all" type="button">All (6)</button>
+<button class="filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant" data-filter="living" type="button">Living Room</button>
+<button class="filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant" data-filter="dining" type="button">Dining</button>
+<button class="filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant" data-filter="bedroom" type="button">Bedroom</button>
+<button class="filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant" data-filter="office" type="button">Office</button>
+<button class="filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant" data-filter="wardrobe" type="button">Wardrobes</button>
+</div>
+<!-- Product Cards Grid -->
+<div class="flex flex-col gap-4 mt-2" id="products-container">
+<!-- Product 1 -->
+<div class="product-item flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm" data-category="living">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="The Lekki Royal Velvet Sectional in rich deep emerald Turkish velvet on polished honey teakwood legs, modular curved luxury sofa positioned in an architectural living room with floor to ceiling windows in Lagos" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf1mBIeRJwWDblWoGc21_wAU-iZ8nNomIgSfkbc4HZXFpouDXUP8ywRVkt13fPU4Mo_woVVH0wM9jzhEAs9IwlWeu2iELU1XT4a-3Jo5dBUMdrsjdCCsZ3EvfyOLVV8U_N08fOMWCXuAcoaC78CkHwV99Zt-To6qOB4L53kG44eUwzQztaBDI0sjDeSQDor8go0WBcuhUbcIx8WHmK1Pv2Fz1Z5XJS_0kMv__6eRs">
+<div class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-primary/80 backdrop-blur-md text-on-primary font-label-sm text-[10px] font-bold">Best Seller</div>
+</div>
+<div class="p-3.5 flex flex-col gap-2">
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">The Lekki Royal Velvet Sectional</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Turkish emerald velvet • Kiln-dried hardwood frame</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Commission Price</span>
+<span class="font-title-md text-title-md font-bold text-primary">₦1,450,000</span>
+</div>
+<a class="px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20interested%20in%20The%20Lekki%20Royal%20Velvet%20Sectional" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span class="">WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="product-item flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm" data-category="dining">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="The Ikoyi Fluted Dining Set with 8 fluted upholstered chairs around a massive solid seasoned teakwood dining table with micro brass inlay details, set in an opulent Abuja Maitama dining room with ambient chandelier" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkZKMr8lyA4IEdwECq2jbOJhlQxU8Bcf8zX_FLaq2Gip2lngyUxLOJim7qwyOaYLcpJXwnrmRP6UrrySMMwOer9kbdSBsZnSTgNTCb__DdGGwEUYuQwO8-tc9f8qlIWl_FrmZ5suh7ffq7DmKb2C_MVfZGArs_tGeH-7-hv2VoWuZM3VFE3n5CWu9vqvEhEb6G1y5Iwq2Pd2YSXDiSNeDNPaI38GsJnMcKiI6tJKg">
+</div>
+<div class="p-3.5 flex flex-col gap-2">
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">The Ikoyi Fluted Dining Set (8-Seater)</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Solid seasoned Teakwood • Brushed brass leg caps</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Commission Price</span>
+<span class="font-title-md text-title-md font-bold text-primary">₦2,200,000</span>
+</div>
+<a class="px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20interested%20in%20The%20Ikoyi%20Fluted%20Dining%20Set" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span class="">WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="product-item flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm" data-category="bedroom">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="The Eko Grand Master Bedframe with high fluted acoustic headboard in warm taupe bouclé fabric, integrated floating nightstands with warm reading sconces, solid hardwood frame in a luxury penthouse bedroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzm8iKdlyPpEfv43l_-uLSlnG_yusp6JVErs_D45fBVktEpK2-tQkPT5XyZXNoZEd6b5F8nu1ogx6Qq1dzIzeomrzgue9YEtzdyQAFLLOs1EX0FK96k-aTdeVpWy0VLPcKEyJfZ0LxYIa4Bofjzdm00RHxEO4-Be9lJqTpyE-gKdNici-Cxf17ZFCdWFhcl1jn6exzKa1XYz13_2GyQVoif6jsJBoByei1n56qkJU">
+</div>
+<div class="p-3.5 flex flex-col gap-2">
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">The Eko Grand Master Bedframe</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">King 6ft x 6ft • Hydraulic storage base &amp; boucle headboard</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Commission Price</span>
+<span class="font-title-md text-title-md font-bold text-primary">₦1,150,000</span>
+</div>
+<a class="px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20interested%20in%20The%20Eko%20Grand%20Master%20Bedframe" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span class="">WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="product-item flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm" data-category="office">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="The Victoria Executive Desk and matching credenza crafted from American Walnut veneer and matte black powder-coated steel base, set in a modern Nigerian corporate executive suite in Victoria Island" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_qKgmUoU7xKVcAHTLrI1HZlrni_mmne2hRyU_WvAkWzSC1zlHvcARiJf5pQYxqLSKeNQRzX3VlH7VVg4NyZJz3jRLUhBd3r3aY-5Tqz1hRBCJvzRo8twoTFeGj6PLckD-ljq1y00ZYAsMMuWZAsIDpnA1-j8wMXTSkg-N7i08Wg_qy97XEF3IlsNYjUkRuDU3wjTYZLjJ5NIwlDj_g_77H-SSJeWqpaMm1Q4W3Qs">
+</div>
+<div class="p-3.5 flex flex-col gap-2">
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">The Victoria Executive Desk &amp; Credenza</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">American Walnut veneer • Cable management &amp; lock drawer</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Commission Price</span>
+<span class="font-title-md text-title-md font-bold text-primary">₦980,000</span>
+</div>
+<a class="px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20interested%20in%20The%20Victoria%20Executive%20Desk" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span class="">WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="product-item flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm" data-category="wardrobe">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="Floor-to-Ceiling Walk-In Wardrobe with tinted smoked glass doors, warm integrated vertical LED strip lighting, custom velvet jewelry organizer drawers and tailored shoe display shelving in a luxury home" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-bV5C7XdSbhzVxf__4Ap1IcycQTMEO-wme9Rhbq0BbvaHc1WBIiRdft4rKR6_YOebGSX7YpgpAI4W-97A_0ojYxBJDsL_13RLeFn3JDEqwSuGupYEi-W4p70AUwO1odp5aZ44XWB0xJ49VhmqZ1pMDG61SFBKsYuDaNopv9eWfK_I0-S7QxOhoqZhsevkoLFMGlOa3yaMnZJVh5yeMxzqb6UI03kmRBvFiY8OpRU">
+</div>
+<div class="p-3.5 flex flex-col gap-2">
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">Floor-to-Ceiling Walk-In Wardrobes</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Smoked glass • Concealed warm LED profiles &amp; soft-close</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Commission Price</span>
+<span class="font-title-md text-title-md font-bold text-primary">₦1,500,000+</span>
+</div>
+<a class="px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20interested%20in%20Custom%20Walk-In%20Wardrobes" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span class="">WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="product-item flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm" data-category="living">
+<div class="relative aspect-[16/10] w-full">
+<img class="w-full h-full object-cover" data-alt="Pair of marble and brass nesting coffee tables featuring Calacatta honed marble top on electroplated brushed brass cylindrical base sitting on a luxury wool rug in an Ilorin GRA residence" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz3G_M6y05yJ5PpHxLJxeXs_sU5o9VpdfKZLpRYT3k2myI8rX_T5K1wbhu0d8agF1_eKVYsfxp3msueLMl9i0UmKmmjLJaKc3QOLDDs-ctNmN8yeuwH67mghIKkmaPMk3GPs6xNU2vZ4KUzT2iwlyq-4jycyPEBBfCBnYs5ST6aHVU3Kh-MXsyVX1Oi9qtNfHfEX6iNeju7QVd_QXJGeMoeJPhcX-ZR3G3RnA3Zbc">
+</div>
+<div class="p-3.5 flex flex-col gap-2">
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">Marble &amp; Brass Nesting Tables</h3>
+<p class="font-body-sm text-[12px] text-on-surface-variant">Honed white marble • Rust-electroplated brass base</p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Commission Price</span>
+<span class="font-title-md text-title-md font-bold text-primary">₦380,000</span>
+</div>
+<a class="px-3.5 py-2 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1.5 active:scale-95 transition-transform" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20interested%20in%20Marble%20and%20Brass%20Nesting%20Tables" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span class="">WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. THE ATELIER PROCESS -->
+<section class="px-gutter-mobile py-6 bg-surface-container">
+<div class="flex flex-col gap-1 mb-4">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container font-semibold">How We Work</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">The Atelier Process</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">“Inspired by you, designed by Rashy.”</p>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Step 01 -->
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-secondary-container flex items-center justify-center font-label-sm font-bold">
+          01
+        </div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">Share Your Idea</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant mt-0.5 leading-relaxed">
+            Send us inspiration photos, a Pinterest board, or room sketches via WhatsApp. Our team reviews your dimensions instantly.
+          </p>
+</div>
+</div>
+<!-- Step 02 -->
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-secondary-container flex items-center justify-center font-label-sm font-bold">
+          02
+        </div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">We Design It</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant mt-0.5 leading-relaxed">
+            Receive photorealistic 3D renders, physical fabric and timber swatch options, alongside itemized, transparent pricing.
+          </p>
+</div>
+</div>
+<!-- Step 03 -->
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-secondary-container flex items-center justify-center font-label-sm font-bold">
+          03
+        </div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">We Build It</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant mt-0.5 leading-relaxed">
+            Master joiners construct your pieces with seasoned, kiln-dried hardwoods. You receive weekly video progress updates directly.
+          </p>
+</div>
+</div>
+<!-- Step 04 -->
+<div class="flex items-start gap-3 p-3.5 rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-secondary-container flex items-center justify-center font-label-sm font-bold">
+          04
+        </div>
+<div class="flex flex-col">
+<h3 class="font-title-md text-title-md font-bold text-primary">Deliver &amp; Install</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant mt-0.5 leading-relaxed">
+            White-glove delivery, laser-aligned installation, and debris-free handover anywhere in Nigeria.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. CURATED PORTFOLIO & TRANSFORMATION -->
+<section class="px-gutter-mobile py-6">
+<div class="flex flex-col gap-1 mb-3">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container font-semibold">Real Life Transformations</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">Completed Living Spaces</h2>
+</div>
+<!-- Location Badges -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-3">
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-[11px] font-bold whitespace-nowrap">Banana Island</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-[11px] font-bold whitespace-nowrap">Maitama Abuja</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-[11px] font-bold whitespace-nowrap">Ilorin (GRA)</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-[11px] font-bold whitespace-nowrap">Lekki Phase 1</span>
+</div>
+<!-- Case Study Before / After Card -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container-lowest shadow-md">
+<div class="relative w-full aspect-[16/10]">
+<img class="w-full h-full object-cover" data-alt="Before and after split renovation showcase of a luxury Banana Island penthouse living area transformed from concrete shell into architectural warm minimalism with custom fluted paneling and bespoke low-slung seating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2Fa69ZVvCzdspFvLat-O6Nba6dGEsehtAamsFunBbsFzOSuKir_f1EKVM0mWLjNxQTlQQk2AHaYOuCb4n1XTNuxKmpfdC4I_eI7UbfCODskhiQ81s3R7NhTewWT5JtJj_3UsiLSdAdIYuD3M0Jw2sFpZi4zf-FAOkZ1YCxlw4DeZACT4RPRjNUSSChYDtEKkSvM2sAAaDnvmVmRwafDpn-E_X-DwC6lbdaH-HS1w">
+<div class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded bg-primary text-secondary-container font-label-sm text-[10px] font-bold tracking-wider uppercase">
+          Full Turnkey Scope
+        </div>
+<div class="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md text-primary font-label-sm text-[10px] font-bold">
+          Turnaround: 28 Days
+        </div>
+</div>
+<div class="p-3.5 flex flex-col gap-1.5">
+<h3 class="font-headline-sm text-title-md font-bold text-primary">Banana Island Penthouse: Bare Shell to Serenity</h3>
+<p class="font-body-sm text-[13px] text-on-surface-variant">
+          Complete spatial overhaul including sound-damped fluted wall panels, bespoke monolithic credenzas, custom deep-seating modular sofas, and hidden lighting.
+        </p>
+</div>
+</div>
+<!-- Gallery Carousel Grid -->
+<div class="grid grid-cols-3 gap-2 mt-3">
+<div class="flex flex-col gap-1">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Diplomatic residence lounge in Maitama Abuja featuring custom fluted iroko wood credenza and ivory linen club chairs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzIOYAGMBBokxuJCCZx3FYU8g8qtJVRL6SI0fScNDpdtM_YvHrZuyWy-l-pKyFSghAb7j62sFr1iDR5o8ShhmPxx8EYdtyKKcwQnQS62h5vTJJsTOzlKJOR0luC7XCidr4v29MFwmsvaKmm6pdWhrxotaxL1EkNQefHXj0ckq7UFEiRdCxwVmdiM0t5v2GCgZjd8Flcgc8xOF9ulXzzJKylq7Zw7VBSCWTtvuIoDA">
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant truncate">Maitama Lounge</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Executive 14-seater boardroom table in dark smoked walnut wood with brass cable insets in Victoria Island Lagos" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_i9nOi9Nks1rWmI9TQSkCus0m6-D2XSmaiy6Zw4I4FPatsQ9gmEQpd7UB3_7S7AAwU-ZrPk9-9gNGJLDNBB_H1PHRPtB21zLuu60o2u-pQyT99sed9f770ZfwPeG8VreB2wLRfIFBvsBhKU4SV4APCOHvDK1Hny_kprbNGeMTSBhdhNK9e1vKLlAHquRCxDpq862KaKoDc9gewAGG02sn4Id-KdDo6YjBX3vNJoE">
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant truncate">VI Boardroom</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="The Palm Haven Master Suite with integrated headboard, warm cove illumination and fluted wardrobes in Lekki Lagos" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNfoOThuuaHjDVOPpmGO1JAnPGQw1zTniKQj-pMyGc6D5zL9MdEmAPCM1n33znbOyJZe1YFnEO0MfSnFOT4Fy6W67yu23LvfVc23kl8acbGQiT-EvLavIj5i90A_PsvOmO2lEl6K_HkBTJilFY1C6K09N5bTuOP7QAVXMmCNx3G41zFzRU__WRoNjEa68DD4bz-VLAf0yfDblvPoQiqONyaT4YqWcYJyoLOttRJFg">
+</div>
+<span class="font-label-sm text-[10px] text-on-surface-variant truncate">Lekki Master Suite</span>
+</div>
+</div>
+</section>
+<!-- 6. WHY DISCERNING CLIENTS TRUST US -->
+<section class="px-gutter-mobile py-6 bg-surface-container-low">
+<div class="flex flex-col gap-1 mb-4">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container font-semibold">The Rashy Standard</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">Why Discerning Clients Trust Us</h2>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Trust 1 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest flex flex-col gap-2 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<div>
+<h3 class="font-title-md text-[14px] font-bold text-primary leading-snug">Seasoned Hardwood</h3>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-1 leading-snug">Kiln-dried Teak &amp; Iroko. Zero warping, termite-treated permanence.</p>
+</div>
+</div>
+<!-- Trust 2 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest flex flex-col gap-2 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">straighten</span>
+<div>
+<h3 class="font-title-md text-[14px] font-bold text-primary leading-snug">Millimeter-Exact Sizing</h3>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-1 leading-snug">Laser-measured site verification for effortless architectural fit.</p>
+</div>
+</div>
+<!-- Trust 3 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest flex flex-col gap-2 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">schedule</span>
+<div>
+<h3 class="font-title-md text-[14px] font-bold text-primary leading-snug">Guaranteed Timelines</h3>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-1 leading-snug">Milestone video clips with punctual, scheduled delivery dates.</p>
+</div>
+</div>
+<!-- Trust 4 -->
+<div class="p-3.5 rounded-xl bg-surface-container-lowest flex flex-col gap-2 shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[24px]">workspace_premium</span>
+<div>
+<h3 class="font-title-md text-[14px] font-bold text-primary leading-snug">5-Year Structural Warranty</h3>
+<p class="font-body-sm text-[11px] text-on-surface-variant mt-1 leading-snug">Direct factory pricing backed by guaranteed master joinery care.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. CLIENT ENDORSEMENTS -->
+<section class="px-gutter-mobile py-6">
+<div class="flex flex-col gap-1 mb-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-[18px]">reviews</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-on-tertiary-container font-semibold">Verified Feedback</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">What Our Clients Say</h2>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Testimonial 1 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic leading-relaxed">
+          “Rashy transformed our entire Victoria Island duplex. The joinery on the fluted dining table and matching credenza is world-class. No squeaks, beautiful solid teak.”
+        </p>
+<div class="flex items-center gap-2.5 pt-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center font-label-sm font-bold text-primary">
+            OD
+          </div>
+<div class="flex flex-col">
+<span class="font-title-md text-[13px] font-bold text-primary leading-tight">Dr. Olawale Davies</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Victoria Island, Lagos</span>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic leading-relaxed">
+          “We ordered from Abuja and were sent WhatsApp video updates every Tuesday. The master bedroom walk-in wardrobes and king bed were installed flawlessly.”
+        </p>
+<div class="flex items-center gap-2.5 pt-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center font-label-sm font-bold text-primary">
+            AB
+          </div>
+<div class="flex flex-col">
+<span class="font-title-md text-[13px] font-bold text-primary leading-tight">Mrs. Amina Bello</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Maitama, Abuja</span>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2.5">
+<div class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface italic leading-relaxed">
+          “Their custom emerald velvet sectional is the centerpiece of our home. Seamless delivery to Lekki Phase 1, highly recommended!”
+        </p>
+<div class="flex items-center gap-2.5 pt-1">
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center font-label-sm font-bold text-primary">
+            TA
+          </div>
+<div class="flex flex-col">
+<span class="font-title-md text-[13px] font-bold text-primary leading-tight">Tunde &amp; Kemi Adeleke</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Lekki Phase 1, Lagos</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. MOBILE CONSULTATION & INSTANT QUOTE REQUEST -->
+<section class="px-gutter-mobile py-6" id="consultation-quote">
+<div class="p-5 rounded-2xl bg-primary text-on-primary shadow-xl flex flex-col gap-4 relative overflow-hidden">
+<!-- Glow effect -->
+<div class="absolute -bottom-16 -right-16 w-52 h-52 rounded-full bg-secondary-container/10 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col gap-1">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container w-fit">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+<span class="font-label-sm text-[10px] uppercase tracking-wider text-secondary-container font-semibold">Direct Workshop Access</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-white leading-tight">
+          Ready to Transform Your Space?
+        </h2>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          Fill out this form or chat with our design team on WhatsApp for an itemized estimate and 3D preview.
+        </p>
+</div>
+<!-- Quick Consultation Form -->
+<form class="flex flex-col gap-3" id="quote-form" onsubmit="event.preventDefault(); document.getElementById('quote-feedback').classList.remove('hidden');">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-[11px] uppercase tracking-wider text-on-primary-container font-medium">Full Name</label>
+<input class="w-full px-3.5 py-2.5 rounded bg-surface text-on-surface text-body-sm outline-none font-body-sm focus:ring-2 focus:ring-secondary-container" placeholder="e.g. Chief Babatunde Adeleke" required="" type="text">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-[11px] uppercase tracking-wider text-on-primary-container font-medium">WhatsApp Number</label>
+<input class="w-full px-3.5 py-2.5 rounded bg-surface text-on-surface text-body-sm outline-none font-body-sm focus:ring-2 focus:ring-secondary-container" placeholder="+234 800 000 0000" required="" type="tel">
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-[10px] uppercase tracking-wider text-on-primary-container font-medium">Project Scope</label>
+<select class="w-full px-2.5 py-2.5 rounded bg-surface text-on-surface text-[12px] outline-none font-body-sm focus:ring-2 focus:ring-secondary-container">
+<option>Living Room Suite</option>
+<option>Dining &amp; Kitchen</option>
+<option>Master Bedroom</option>
+<option>Full Home Turnkey</option>
+<option>Executive Office</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-[10px] uppercase tracking-wider text-on-primary-container font-medium">Budget Range</label>
+<select class="w-full px-2.5 py-2.5 rounded bg-surface text-on-surface text-[12px] outline-none font-body-sm focus:ring-2 focus:ring-secondary-container">
+<option>₦500k – ₦1.5M</option>
+<option>₦1.5M – ₦3.5M</option>
+<option>₦3.5M – ₦7.5M</option>
+<option>₦7.5M – ₦15M+</option>
+</select>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-[11px] uppercase tracking-wider text-on-primary-container font-medium">City / Location</label>
+<input class="w-full px-3.5 py-2.5 rounded bg-surface text-on-surface text-body-sm outline-none font-body-sm focus:ring-2 focus:ring-secondary-container" placeholder="e.g. Lagos, Abuja, or Ilorin (GRA)" required="" type="text">
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-[11px] uppercase tracking-wider text-on-primary-container font-medium">Notes &amp; Dimensions</label>
+<textarea class="w-full px-3.5 py-2 rounded bg-surface text-on-surface text-body-sm outline-none font-body-sm focus:ring-2 focus:ring-secondary-container" placeholder="Tell us room details, preferred colors, or wood preference..." rows="2"></textarea>
+</div>
+<button class="w-full py-3.5 px-4 rounded-full bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 active:scale-95 transition-transform mt-1 shadow-md" type="submit">
+<span class="material-symbols-outlined text-[20px]">assignment_turned_in</span>
+<span class="">Request Free Quote &amp; 3D Consultation</span>
+</button>
+<div class="hidden p-3 rounded bg-secondary-container/20 text-secondary-container text-center font-label-sm text-[12px]" id="quote-feedback">
+          Thank you! Our lead designer will message your WhatsApp within 15 minutes.
+        </div>
+</form>
+<!-- Direct Concierge Link -->
+<div class="pt-3 border-t border-primary-container/60 flex flex-col gap-2">
+<a class="flex items-center justify-center gap-2 py-3 px-4 rounded-full bg-primary-container text-secondary-container hover:bg-primary-container/80 transition-colors" href="https://wa.me/?text=Hello%20Rashy%20Furnitures,%20I%20would%20like%20to%20consult%20with%20your%20team" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">forum</span>
+<span class="font-label-sm text-[12px] font-bold">Fast-Track WhatsApp: +234 812 345 6789</span>
+</a>
+<p class="font-label-sm text-[11px] text-center text-on-primary-container">Average response time: &lt; 15 mins (8:00 AM – 8:00 PM WAT)</p>
+</div>
+</div>
+</section>
+<!-- 9. MOBILE FOOTER -->
+<footer class="px-gutter-mobile pt-8 pb-12 bg-surface-container-high text-on-surface flex flex-col gap-6">
+<div class="flex items-start gap-3">
+<img alt="Rashy Furnitures Logo" class="w-12 h-12 object-contain rounded-lg bg-surface p-1" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQuXMkc5nLJ3RZCDLcz-ljh1cJ9eZFUN1DQeyoh6N_gxiuje3oHhaQfPkzYrSot53XCbEFjdRHtEIFeKpnSTAoEWDGHFl45zpLG2AmX1sIXn1EEFT5Y1pq8OOXuJXK8GdXxFSFDeJeOitInT4llTgEMjcgQ91ziHCMP_raUpVXJscmIn3mRFH5XKTmx5_BnQz2jPOwcbYk0JUBkd8bm_H0HuRni8sisvfIiNDRwo2M_8f0o9ANNEdo">
+<div class="flex flex-col">
+<h4 class="font-title-md text-title-md font-bold text-primary">Rashy Furnitures &amp; Interior</h4>
+<p class="font-label-sm text-[11px] text-on-tertiary-container font-semibold uppercase tracking-wider">Inspired by you, designed by Rashy.</p>
+<p class="font-label-sm text-[11px] text-on-surface-variant mt-0.5">@rashyfurnitureinteriordeco</p>
+</div>
+</div>
+<div class="flex flex-col gap-1 text-body-sm text-[13px] text-on-surface-variant leading-relaxed">
+<p class=""><strong class="text-primary font-semibold">Workshop &amp; Studios:</strong> Serving Lagos, Abuja (FCT), Ilorin (Kwara State), and Port Harcourt with bespoke logistics.</p>
+<p class="mt-1">Specialists in high-density seasoned timber, architectural wall boiserie, and bespoke upholstery.</p>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<a class="flex items-center gap-1.5 font-label-sm text-label-sm hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">photo_camera</span>
+<span class="">Instagram</span>
+</a>
+<a class="flex items-center gap-1.5 font-label-sm text-label-sm hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">videocam</span>
+<span class="">TikTok</span>
+</a>
+<a class="flex items-center gap-1.5 font-label-sm text-label-sm hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span class="">Email Us</span>
+</a>
+</div>
+<div class="pt-4 border-t border-outline-variant/30 flex flex-col gap-1">
+<p class="font-label-sm text-[11px] text-on-surface-variant">
+        © 2025 Rashy Furnitures and Interior Deco. All Rights Reserved.
+      </p>
+<p class="font-label-sm text-[10px] text-on-surface-variant/80">
+        Tailored living crafted with Nigerian excellence.
+      </p>
+</div>
+</footer>
+<!-- Floating Quick WhatsApp Button for Seamless Lead Gen -->
+<aside class="fixed bottom-20 right-4 z-40">
+<a aria-label="Direct WhatsApp Concierge" class="w-13 h-13 p-3 rounded-full bg-secondary-container text-on-secondary-container shadow-2xl flex items-center justify-center hover:scale-105 active:scale-95 transition-all" href="https://wa.me/?text=Hello%20Rashy,%20I%20am%20visiting%20your%20website%20and%20would%20like%20to%20discuss%20a%20furniture%20project" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[26px]">chat</span>
+</a>
+</aside>
+</div>
+<script>
+  // Simple category filtering micro-interaction
+  document.querySelectorAll('#collection-filters .filter-chip').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      // Toggle button styles
+      document.querySelectorAll('#collection-filters .filter-chip').forEach(function(b) {
+        b.className = 'filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface-variant';
+      });
+      btn.className = 'filter-chip px-3 py-1.5 rounded-full text-label-sm font-label-sm font-semibold bg-primary text-on-primary';
+
+      var filter = btn.getAttribute('data-filter');
+      var items = document.querySelectorAll('#products-container .product-item');
+
+      items.forEach(function(item) {
+        if (filter === 'all' || item.getAttribute('data-category') === filter) {
+          item.style.display = 'flex';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    });
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_20px_rgba(31,45,42,0.06)]" data-active-classes="text-primary font-bold"><div class="flex items-center justify-around h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] h-12 transition-colors gap-0.5 text-primary font-bold" data-path="showcase" href="#"><span class="material-symbols-outlined text-[22px]">chair</span><span class="font-label-sm text-[10px]">Showcase</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="catalogue" href="#"><span class="material-symbols-outlined text-[22px]">grid_view</span><span class="font-label-sm text-[10px]">Catalogue</span></a><a class="flex items-center justify-center w-12 h-12 rounded-full bg-primary text-secondary-container shadow-[0_4px_12px_rgba(31,45,42,0.25)] hover:bg-primary-container active:scale-95 transition-all -translate-y-2" data-path="bespoke-quote" href="#"><span class="material-symbols-outlined text-[24px]">add_task</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="materials" href="#"><span class="material-symbols-outlined text-[22px]">texture</span><span class="font-label-sm text-[10px]">Timber</span></a><a class="flex flex-col items-center justify-center min-w-[56px] h-12 text-on-surface-variant hover:text-primary transition-colors gap-0.5" data-path="consultation" href="#"><span class="material-symbols-outlined text-[22px]">forum</span><span class="font-label-sm text-[10px]">Inquire</span></a></div></nav>
+
+</body></html>

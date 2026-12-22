@@ -1,0 +1,6 @@
+{
+  "name": "Rashy Furnitures & Interior",
+  "description": "Inspired by you, designed by Rashy. Bespoke Nigerian furniture making, custom joinery, and turnkey interior decoration across Lagos, Abuja, Ilorin, and Port Harcourt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
